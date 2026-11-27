@@ -1,0 +1,8 @@
+This is a sample input file for filecopy.
+
+The parent process reads this file and writes its bytes into a pipe.
+The child process reads the bytes from the pipe and writes them to the output file.
+After the copy, the output file is identical to this one.
+
+Lines of different lengths, an empty line, and a final line without special characters are included,
+so that the copy can be checked with cmp.
